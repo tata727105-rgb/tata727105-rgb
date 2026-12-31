@@ -157,22 +157,6 @@ Various **automation tools, scripts, and development utilities** .
 
 ---
 
-# 🌐 Connect With Me
-
-<p>
- <strong>- **Email:**</strong>  ma.business912@gmail.com</a><br>
-
-
-<strong>- **LinkedIn:**</strong><a href="https://www.linkedin.com/in/mouhamed-achiche ">https://www.linkedin.com/in/mouhamed-achiche</a><br>
-
-
- <strong>- **Portfolio:**</strong><a href="https://portfoli00-virid.vercel.app/">https://portfoli00-virid.vercel.app/</a><br>
-
-<strong>- **Github:**</strong><a href="https://github.com/tata727105-rgb">https://github.com/tata727105-rgb</a><br>
-
-</p>
----
-
 # 📌 Current Focus
 
 - Building **secure and scalable applications**
